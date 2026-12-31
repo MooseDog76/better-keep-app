@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+<head><meta charset="utf-8"><title>New label</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main>
+  <h1>Save to AbleMemo</h1>
+  <p id="where" class="hint"></p>
+  <form id="form">
+    <label><span class="label">Name your new label</span><input id="name" maxlength="40" required autofocus></label>
+    <p class="problem" id="problem" role="alert" hidden></p>
+    <div class="row">
+      <button type="button" id="cancel">Cancel</button>
+      <button type="submit" class="main" id="create">Save with this label</button>
+    </div>
+  </form>
+</main>
+<script type="module" src="newlabel.js"></script>
+</body>
+</html>
